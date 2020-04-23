@@ -30,3 +30,9 @@ On this page you have an Image, and then below we have an Ion-Card with all the 
 
 And finally below for the cocktail and spirit page section, we have a Ion text area that prompt's the user for some input and then below we have an Ion-Button. Once the user has wrote in their comments to the text area, the button then has a method that will store the users information into local storage.
 ![](https://github.com/stephenwelch1927/Mobile_Application_Ionic_pProject/blob/master/Images/drinkStorage.png)
+
+#Forum Page
+
+![](https://github.com/stephenwelch1927/Mobile_Application_Ionic_pProject/blob/master/Images/optionForum.png) 
+
+Above is the forum page image and the Ion button once you click into this, you will be prompted with the below image.
