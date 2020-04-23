@@ -35,4 +35,7 @@ And finally below for the cocktail and spirit page section, we have a Ion text a
 
 ![](https://github.com/stephenwelch1927/Mobile_Application_Ionic_pProject/blob/master/Images/optionForum.png) 
 
-Above is the forum page image and the Ion button once you click into this, you will be prompted with the below image.
+Above is the forum page image and the Ion button once you click into this, you will be prompted with the Forum page.
+![](https://github.com/stephenwelch1927/Mobile_Application_Ionic_pProject/blob/master/Images/ForumPage.png)
+
+On this page we have two area's from where on the previous pages the user has clicked and saved their recipe's, we have two method's that look to retrieve the data from local storage and display the contents to the forum page. Next we have a button that integrates with the phone's functions, this ion-button once pushed will then allow the user to use the camera function of the phone. Finally below we have a list of all the cocktails that we are calling through a service, that will go off and retrieve information in a JSON style format.
